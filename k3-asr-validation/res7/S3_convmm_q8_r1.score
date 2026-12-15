@@ -1,0 +1,3 @@
+files=200 chars=2837 errors=52 CER=1.83%
+audio=959.0s enc=50987ms prefill=32097ms dec=71123ms (28.0 ms/tok) RTF=0.1608 (enc 0.0532, prefill 0.0335, dec 0.0742)
+latency ms p50=760 p90=954 p99=1143 max=1212 | per-utt RTF p50=0.164 p90=0.188 max=0.220

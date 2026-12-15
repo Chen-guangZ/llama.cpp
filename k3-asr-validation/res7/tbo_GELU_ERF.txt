@@ -1,0 +1,6 @@
+ggml-spacemit: num_cores=8, core_ids=auto, arch_id=0xa064, vlen=128, shared_mem=393216, use_ime1=0, use_ime2=1
+  GELU_ERF(type=f32,ne_a=[128,2,2,2],v=0,inplace=0): OK
+  GELU_ERF(type=f32,ne_a=[128,2,2,2],v=0,inplace=1): OK
+  GELU_ERF(type=f32,ne_a=[5,7,11,13],v=0,inplace=0): OK
+  3/3 tests passed
+2/2 backends passed

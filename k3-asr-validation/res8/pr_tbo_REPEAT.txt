@@ -1,0 +1,5 @@
+ggml-spacemit: num_cores=8, core_ids=auto, arch_id=0xa064, vlen=128, shared_mem=393216, use_ime1=0, use_ime2=1
+  REPEAT(type=f32,ne=[10,5,4,1],nr=[1,1,1,1]): OK
+  REPEAT(type=f32,ne=[10,5,4,3],nr=[1,1,1,1]): OK
+  2/2 tests passed
+2/2 backends passed

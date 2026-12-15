@@ -1,0 +1,11 @@
+ggml-spacemit: num_cores=8, core_ids=auto, arch_id=0xa064, vlen=128, shared_mem=393216, use_ime1=0, use_ime2=1
+  CONV_2D_IM2COL(ne_input=[100,128,1,2],ne_kernel=[3,3,1,480],stride=2,padding=1,bias=1,gelu=1): OK
+  CONV_2D_IM2COL(ne_input=[50,64,480,2],ne_kernel=[3,3,480,480],stride=2,padding=1,bias=1,gelu=1): OK
+  CONV_2D_IM2COL(ne_input=[25,32,480,3],ne_kernel=[3,3,480,480],stride=2,padding=1,bias=1,gelu=1): OK
+  CONV_2D_IM2COL(ne_input=[33,21,16,1],ne_kernel=[3,3,16,32],stride=2,padding=1,bias=1,gelu=1): OK
+  CONV_2D_IM2COL(ne_input=[7,9,8,2],ne_kernel=[3,3,8,32],stride=2,padding=1,bias=1,gelu=1): OK
+  CONV_2D_IM2COL(ne_input=[25,32,480,1],ne_kernel=[3,3,480,480],stride=2,padding=1,bias=0,gelu=0): OK
+  CONV_2D_IM2COL(ne_input=[25,32,480,1],ne_kernel=[3,3,480,480],stride=2,padding=1,bias=1,gelu=0): OK
+  CONV_2D_IM2COL(ne_input=[25,32,480,1],ne_kernel=[3,3,480,480],stride=2,padding=1,bias=0,gelu=1): OK
+  8/8 tests passed
+2/2 backends passed

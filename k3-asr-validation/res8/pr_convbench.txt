@@ -1,0 +1,5 @@
+conv 25 32 480 3 480 5 sched=1 SPACEMIT0 min 5.946 med 6.045 max 6.078 ms (reps 5) vs CPU: n=299520 max_abs=1.33514e-05 rel_rms=2.5e-07 nonfinite=0 OK 
+conv 9 7 1 2 16 5 sched=1 SPACEMIT0 min 0.044 med 0.048 max 0.061 ms (reps 5) vs CPU: n=640 max_abs=1.19209e-07 rel_rms=3.61e-08 nonfinite=0 OK 
+mm 4320 4000 480 5 sched=1 SPACEMIT0 min 19.203 med 20.271 max 20.885 ms (reps 5) vs CPU: n=1920000 max_abs=1.90735e-06 rel_rms=2.54e-07 nonfinite=0 OK 
+mm 7680 91 896 5 sched=1 SPACEMIT0 min 4.696 med 4.896 max 5.079 ms (reps 5) vs CPU: n=81536 max_abs=3.33786e-06 rel_rms=3.13e-07 nonfinite=0 OK 
+mm 9 16000 480 5 sched=1 SPACEMIT0 min 1.995 med 1.999 max 2.067 ms (reps 5) vs CPU: n=7680000 max_abs=2.98023e-08 rel_rms=4.5e-08 nonfinite=0 OK 

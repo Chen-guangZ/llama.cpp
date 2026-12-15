@@ -1,0 +1,7 @@
+[09:57:23] pr build of mtmd tests rc=0
+[09:57:27] pr test-mtmd-impl: rc=0 | 1 lines mentioning fail | test_fish_dac_chunks (55 assertion(s))                                          [PASS];test_kokoro_istft (2 assertion(s))                                              [PASS];test_qwen3a_tokens_for_frames (10 assertion(s))                                 [PASS];tests      : 24;
+[09:57:27] pr test-mtmd-c-api: rc=0 | 0 lines mentioning fail | 
+[10:03:30] pristine build of mtmd tests rc=0
+[10:03:34] pristine test-mtmd-impl: rc=0 | 1 lines mentioning fail | test_fish_dac_chunks (55 assertion(s))                                          [PASS];test_kokoro_istft (2 assertion(s))                                              [PASS];test_qwen3a_tokens_for_frames (10 assertion(s))                                 [PASS];tests      : 24;
+[10:03:34] pristine test-mtmd-c-api: rc=0 | 0 lines mentioning fail | 
+[10:03:34] JOB10 DONE

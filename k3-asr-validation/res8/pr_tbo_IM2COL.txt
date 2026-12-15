@@ -1,0 +1,8 @@
+ggml-spacemit: num_cores=8, core_ids=auto, arch_id=0xa064, vlen=128, shared_mem=393216, use_ime1=0, use_ime2=1
+  IM2COL(type_input=f32,type_kernel=f16,dst_type=f16,ne_input=[100,128,1,5],ne_kernel=[3,3,1,480],s0=2,s1=2,p0=1,p1=1,d0=1,d1=1,is_2D=1): OK
+  IM2COL(type_input=f32,type_kernel=f16,dst_type=f16,ne_input=[50,64,480,1],ne_kernel=[3,3,480,480],s0=2,s1=2,p0=1,p1=1,d0=1,d1=1,is_2D=1): OK
+  IM2COL(type_input=f32,type_kernel=f16,dst_type=f16,ne_input=[25,32,480,2],ne_kernel=[3,3,480,480],s0=2,s1=2,p0=1,p1=1,d0=1,d1=1,is_2D=1): OK
+  IM2COL(type_input=f32,type_kernel=f16,dst_type=f16,ne_input=[7,5,3,2],ne_kernel=[3,3,3,480],s0=2,s1=2,p0=1,p1=1,d0=1,d1=1,is_2D=1): OK
+  IM2COL(type_input=f32,type_kernel=f16,dst_type=f16,ne_input=[13,9,480,1],ne_kernel=[3,3,480,480],s0=2,s1=2,p0=1,p1=1,d0=1,d1=1,is_2D=1): OK
+  5/5 tests passed
+2/2 backends passed

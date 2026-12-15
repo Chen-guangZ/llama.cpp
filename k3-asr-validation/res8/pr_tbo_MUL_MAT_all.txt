@@ -1,0 +1,2 @@
+ggml-spacemit: num_cores=8, core_ids=auto, arch_id=0xa064, vlen=128, shared_mem=393216, use_ime1=0, use_ime2=1
+ggml-spacemit.cpp:913: GGML_ASSERT(size == ggml_nbytes(tensor)) failed

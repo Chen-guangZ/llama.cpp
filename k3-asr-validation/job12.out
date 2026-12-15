@@ -1,0 +1,14 @@
+[10:14:15] pristine run 1 rc=134 OK=543 FAIL=119 f16-weight FAIL=0 abort: GGML_ASSERT(size == ggml_nbytes(tensor)) failed
+[10:15:04] pr run 1 rc=134 OK=561 FAIL=117 f16-weight FAIL=0 abort: GGML_ASSERT(size == ggml_nbytes(tensor)) failed
+[10:15:50] pristine run 2 rc=134 OK=544 FAIL=118 f16-weight FAIL=0 abort: GGML_ASSERT(size == ggml_nbytes(tensor)) failed
+[10:16:38] pr run 2 rc=134 OK=561 FAIL=117 f16-weight FAIL=0 abort: GGML_ASSERT(size == ggml_nbytes(tensor)) failed
+[10:17:24] pristine run 3 rc=134 OK=544 FAIL=118 f16-weight FAIL=0 abort: GGML_ASSERT(size == ggml_nbytes(tensor)) failed
+[10:18:13] pr run 3 rc=134 OK=559 FAIL=119 f16-weight FAIL=0 abort: GGML_ASSERT(size == ggml_nbytes(tensor)) failed
+[10:18:13] failing cases common to all 6 runs: 114; seen in some runs only: 5
+[10:18:13] per build, cases that fail in only some of its 3 runs: pristine 2, pr 3
+      1       5 MUL_MAT(type_a=nvfp4,type_b=f32,m=16,n=6,k=256
+      1       5 MUL_MAT(type_a=f8_e4m3,type_b=f32,m=16,n=8,k=256
+      1       5 MUL_MAT(type_a=f8_e4m3,type_b=f32,m=16,n=1,k=64
+      1       5 MUL_MAT(type_a=f32,type_b=f32,m=32,n=4,k=32
+      1       4 MUL_MAT(type_a=f8_e4m3,type_b=f32,m=16,n=16,k=64
+[10:18:13] JOB12 DONE
